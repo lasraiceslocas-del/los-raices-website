@@ -1,0 +1,65 @@
+{
+  "nav": {
+    "menu": "Menü",
+    "events": "Events",
+    "gallery": "Galerie",
+    "contact": "Kontakt"
+  },
+  "footer": {
+    "tagline": "Inselküche, Drinks und Events in Bocas del Toro.",
+    "phone": "Telefon",
+    "rights": "Alle Rechte vorbehalten."
+  },
+  "weather": {
+    "title": "Wetter – Isla Carenero",
+    "subtitle": "Live-Vorhersage nahe Flughafen BOC",
+    "forecast": "5-Tage Vorschau",
+    "wind": "Wind",
+    "humidity": "Luftfeuchtigkeit",
+    "rain": "Regen",
+    "missingKey": "Wetter ist noch nicht verbunden. OPENWEATHER_API_KEY in Vercel hinzufügen."
+  },
+  "home": {
+    "headline": "Los Raíces",
+    "subheadline": "Tropisches Restaurant und Event-Location auf Isla Carenero, Bocas del Toro.",
+    "menuBtn": "Menü ansehen",
+    "eventsBtn": "Events",
+    "directionsBtn": "Route",
+    "foodTitle": "Frisches Essen + Cocktails",
+    "foodText": "Lokale Aromen, kalte Drinks und Insel-Vibes direkt am Wasser.",
+    "eventsTitle": "Events & private Feiern",
+    "eventsText": "Live-Musik, Sunset-Dinner und private Veranstaltungen.",
+    "islandTitle": "Carenero Vibes",
+    "islandText": "Entspannter tropischer Rückzugsort, nur Minuten von Bocas Town.",
+    "galleryTitle": "Galerie",
+    "galleryText": "Ein Vorgeschmack auf die Atmosphäre von Los Raíces.",
+    "viewGallery": "Galerie ansehen",
+    "contactTitle": "Kontakt & Standort",
+    "contactText": "Finde uns auf Google Maps oder schreibe uns direkt.",
+    "phone": "Telefon",
+    "instagram": "Instagram",
+    "google": "Google Maps",
+    "whatsapp": "WhatsApp Nachricht"
+  },
+  "menu": {
+    "title": "Menü",
+    "subtitle": "Unser aktuelles Menü ist online verfügbar und wird über Google aktualisiert.",
+    "googleMenuTitle": "Menü auf Google öffnen",
+    "googleMenuText": "Immer die aktuellste Version.",
+    "imagesTitle": "Menü-Bilder",
+    "imagesText": "Du kannst später Menü-Bilder hochladen (Englisch / Spanisch).",
+    "menuEnglish": "Englisches Menü",
+    "menuSpanish": "Spanisches Menü",
+    "uploadLater": "(Bald verfügbar)"
+  },
+  "events": {
+    "title": "Event-Kalender",
+    "subtitle": "Kommende Events und besondere Abende bei Los Raíces.",
+    "comingSoonTitle": "Kommt bald",
+    "comingSoonText": "Nächstes Upgrade: ein Kalender-System mit automatischer Google-Synchronisation."
+  },
+  "gallery": {
+    "title": "Galerie",
+    "subtitle": "Essen, Sonnenuntergänge und Insel-Lifestyle bei Los Raíces."
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "nav": {
+    "menu": "Menu",
+    "events": "Events",
+    "gallery": "Gallery",
+    "contact": "Contact"
+  },
+  "footer": {
+    "tagline": "Island food, drinks, and events in Bocas del Toro.",
+    "phone": "Phone",
+    "rights": "All rights reserved."
+  },
+  "weather": {
+    "title": "Weather – Isla Carenero",
+    "subtitle": "Live forecast near BOC airport",
+    "forecast": "5-day forecast",
+    "wind": "Wind",
+    "humidity": "Humidity",
+    "rain": "rain",
+    "missingKey": "Weather is not connected yet. Add OPENWEATHER_API_KEY in Vercel Environment Variables."
+  },
+  "home": {
+    "headline": "Los Raíces",
+    "subheadline": "A tropical restaurant and event space on Isla Carenero, Bocas del Toro.",
+    "menuBtn": "View Menu",
+    "eventsBtn": "Events",
+    "directionsBtn": "Directions",
+    "foodTitle": "Fresh Food + Cocktails",
+    "foodText": "Local flavors, cold drinks, and island energy — right on the water.",
+    "eventsTitle": "Events & Private Parties",
+    "eventsText": "Live music, sunset dinners, and private celebrations.",
+    "islandTitle": "Carenero Vibes",
+    "islandText": "A relaxed tropical escape, minutes from Bocas Town.",
+    "galleryTitle": "Gallery",
+    "galleryText": "A preview of the Los Raíces atmosphere.",
+    "viewGallery": "View Gallery",
+    "contactTitle": "Contact & Location",
+    "contactText": "Find us on Google Maps or message us directly.",
+    "phone": "Phone",
+    "instagram": "Instagram",
+    "google": "Google Maps",
+    "whatsapp": "Message on WhatsApp"
+  },
+  "menu": {
+    "title": "Menu",
+    "subtitle": "Our latest menu is available online and updated through Google.",
+    "googleMenuTitle": "Open Menu on Google",
+    "googleMenuText": "Always the most up-to-date version.",
+    "imagesTitle": "Menu Images",
+    "imagesText": "You can upload menu images later (English / Spanish).",
+    "menuEnglish": "English Menu",
+    "menuSpanish": "Spanish Menu",
+    "uploadLater": "(Upload coming soon)"
+  },
+  "events": {
+    "title": "Events Calendar",
+    "subtitle": "Upcoming events and special nights at Los Raíces.",
+    "comingSoonTitle": "Coming soon",
+    "comingSoonText": "Next upgrade: a full calendar system that auto-syncs with your Google Events / schedule."
+  },
+  "gallery": {
+    "title": "Gallery",
+    "subtitle": "Food, sunsets, and island life at Los Raíces."
+  }
+}
